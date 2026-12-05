@@ -104,7 +104,7 @@
 
 | Project | Tech Stack | Highlights |
 |---|---|---|
-| **SkillSync – AI-Powered 3D LMS** | React, ASP.NET Core, C#, MySQL, ML.NET, Three.js, SignalR, WebRTC, Gemini API | 3D learning simulations, AI tutoring with RAG, adaptive assessments, personalized learning paths, and real-time virtual classrooms. |
+| **SkillSync – AI-Powered LMS** | React, ASP.NET Core, C#, MySQL, ML.NET, Three.js, SignalR, WebRTC, Gemini API | 3D learning simulations, AI tutoring with RAG, adaptive assessments, personalized learning paths, and real-time virtual classrooms. |
 | **HearTrust 2.0 – AI Scam Detection & Emergency System** | React, TypeScript, BERT, LCNN, WebRTC, Geolocation API | Scam text detection, deepfake audio analysis, live threat scoring, emergency routing, and women's safety features. |
 
 ---
@@ -130,10 +130,6 @@
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=harini2006b-arch&theme=tokyonight&hide_current_streak=true&hide_border=true"/>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=harini2006b-arch&label=PROFILE+VIEWS&color=0A66C2&style=for-the-badge"/>
 </p>
 
 ---
