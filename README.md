@@ -104,8 +104,8 @@
 
 | Project | Tech Stack | Highlights |
 |---|---|---|
-| [SkillSync – AI-Powered 3D LMS](https://github.com/harini2006b-arch/AI-SkillSync) | React, ASP.NET Core, C#, MySQL, ML.NET, Three.js, SignalR, WebRTC, Gemini API | 3D learning simulations, AI tutoring with RAG, adaptive assessments, personalized learning paths, and real-time virtual classrooms. |
-| [HearTrust 2.0 – AI Scam Detection & Emergency System](https://github.com/harini2006b-arch/HearTrust-2.0) | React, TypeScript, BERT, LCNN, WebRTC, Geolocation API | Scam text detection, deepfake audio analysis, live threat scoring, emergency routing, and women's safety features. |
+| **SkillSync – AI-Powered 3D LMS** | React, ASP.NET Core, C#, MySQL, ML.NET, Three.js, SignalR, WebRTC, Gemini API | 3D learning simulations, AI tutoring with RAG, adaptive assessments, personalized learning paths, and real-time virtual classrooms. |
+| **HearTrust 2.0 – AI Scam Detection & Emergency System** | React, TypeScript, BERT, LCNN, WebRTC, Geolocation API | Scam text detection, deepfake audio analysis, live threat scoring, emergency routing, and women's safety features. |
 
 ---
 
